@@ -1,0 +1,6 @@
+{
+  "name": "Pointless Live",
+  "description": "An interactive studio quiz show based on Pointless, featuring the iconic 100-to-0 countdown tower, live multiplayer rooms, simulated contestants, Head-to-Head, and the Jackpot Final.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
